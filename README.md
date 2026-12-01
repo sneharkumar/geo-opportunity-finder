@@ -1,7 +1,7 @@
 # GEO Opportunity Finder
 A research-backed competitive intelligence project exploring AI citation gaps and potential GEO opportunities for B2B SaaS brands.
 
-# Core question
+# Core Question
 Where are competing SaaS domains earning AI citations while a target brand's domain is absent, and which buyer intents and prompts represent potential GEO opportunities?
 
 # Dataset
@@ -12,13 +12,13 @@ Where are competing SaaS domains earning AI citations while a target brand's dom
 - SaaS categories: 8
 - Collection windows: 3
 
-# Case study
+# Case Study
 - Category: CRM & Sales Platform
 - Eligible category responses: 701
 - Target brand: Pipedrive
 - Selected competitors: Salesforce, HubSpot, and Zoho
 
-# Tech stack
+# Tech Stack
 Python, Pandas, NumPy, Plotly, tldextract, Google Colab
 
 # Analytical Workflow
@@ -32,7 +32,7 @@ Data preparation > Domain extraction > Competitive benchmarking > Buyer intent g
 - Zoho domain: 14.27%
 - Pipedrive domain: 7.56%
 
-# Buyer intent gaps
+# Buyer Intent Gaps
 - Pipedrive recorded 0 citation visibility across AI-focused and Direct comparison intents.
 - Trust & Validation visibility was limited to 1.45%.
 - Alternatives & Competitors showed relatively stronger visibility at 18.75%.
