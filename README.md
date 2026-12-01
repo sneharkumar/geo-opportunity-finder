@@ -18,5 +18,7 @@ This project uses a structured AI search research dataset covering:
 Python, Pandas, NumPy, Plotly, tldextract, Google Colab
 
 # Project status
-In development
+In development.
+
+# Competitive Citation Visibility
 
